@@ -1,0 +1,407 @@
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>진충연 | 산업융합디자인 포트폴리오</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Noto Sans KR',sans-serif;
+background:#0d1117;
+color:white;
+overflow-x:hidden;
+}
+
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 80px;
+display:flex;
+justify-content:flex-end;
+background:rgba(0,0,0,0.3);
+backdrop-filter:blur(15px);
+z-index:999;
+}
+
+nav ul{
+display:flex;
+gap:40px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#ffcabf;
+}
+
+.hero{
+height:100vh;
+/* 背景图写法正确，同目录下 profile.jpg 即可加载 */
+background: url("profile.jpg") center center / cover no-repeat;
+position:relative;
+display:flex;
+align-items:center;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+inset:0;
+background:
+linear-gradient(
+90deg,
+rgba(0,0,0,.92) 0%,
+rgba(0,0,0,.75) 40%,
+rgba(0,0,0,.25) 100%
+);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+padding-left:8%;
+max-width:700px;
+}
+
+.hero-content span{
+font-size:20px;
+opacity:.8;
+}
+
+.hero-content h1{
+font-size:90px;
+line-height:1;
+color:#ffcabf;
+margin:15px 0;
+}
+
+.hero-content h2{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+border:1px solid #ffcabf;
+border-radius:10px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+
+.btn:hover{
+background:#ffcabf;
+color:black;
+}
+
+section{
+padding:100px 10%;
+}
+
+.section-title{
+font-size:48px;
+margin-bottom:50px;
+color:#ffcabf;
+}
+
+.about{
+max-width:1000px;
+line-height:2;
+font-size:18px;
+}
+
+.timeline{
+position:relative;
+padding-left:50px;
+}
+
+.timeline::before{
+content:'';
+position:absolute;
+left:12px;
+top:0;
+width:4px;
+height:100%;
+background:#ffcabf;
+}
+
+.timeline-item{
+position:relative;
+margin-bottom:70px;
+opacity:0;
+transform:translateY(50px);
+transition:1s;
+}
+
+.timeline-item.show{
+opacity:1;
+transform:translateY(0);
+}
+
+.timeline-item::before{
+content:'';
+position:absolute;
+left:-46px;
+top:8px;
+width:20px;
+height:20px;
+background:#ffcabf;
+border-radius:50%;
+}
+
+.timeline-item h3{
+font-size:28px;
+color:#ffcabf;
+margin-bottom:15px;
+}
+
+.timeline-item p{
+line-height:2;
+font-size:17px;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.skill{
+background:#161b22;
+padding:30px;
+border-radius:15px;
+text-align:center;
+font-size:20px;
+transition:.3s;
+}
+
+.skill:hover{
+transform:translateY(-8px);
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:#161b22;
+padding:30px;
+border-radius:15px;
+transition:.3s;
+}
+
+.project:hover{
+transform:translateY(-10px);
+}
+
+.project h3{
+margin-bottom:15px;
+color:#ffcabf;
+}
+
+.vision{
+max-width:900px;
+font-size:22px;
+line-height:2;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#111;
+margin-top:80px;
+}
+
+@media(max-width:768px){
+.hero-content h1{
+font-size:55px;
+}
+
+.hero-content h2{
+font-size:35px;
+}
+
+.section-title{
+font-size:36px;
+}
+
+nav{
+padding:15px 20px;
+}
+
+nav ul{
+gap:15px;
+font-size:14px;
+}
+}
+</style>
+</head>
+
+<body>
+<nav>
+<ul>
+<li><a href="#about">소개</a></li>
+<li><a href="#growth">성장과정</a></li>
+<li><a href="#skills">기술스택</a></li>
+<li><a href="#projects">프로젝트</a></li>
+<li><a href="#vision">비전</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+<span>안녕하세요!</span>
+<h1>진충연</h1>
+<h2>산업융합디자인학과 학생</h2>
+<p>
+디자인을 통해 사람과 산업을 연결하고,
+지역사회와 함께 성장하는 융합형 디자이너
+</p>
+<a href="#growth" class="btn">성장 이야기 보기</a>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">자기소개</h2>
+<div class="about">
+안녕하세요.
+저는 산업융합디자인학과에 재학 중인 진충연입니다.
+
+웹디자인, 시각디자인, AI 콘텐츠 제작,
+지역산업 서비스 디자인에 관심을 가지고 있으며
+
+사람과 기술, 산업을 연결하는 디자인을 추구합니다.
+</div>
+</section>
+
+<section id="growth">
+<h2 class="section-title">성장 과정</h2>
+<div class="timeline">
+<div class="timeline-item">
+<h3>고등학교 | 디자인과의 첫 만남</h3>
+<p>
+시각 디자인과 디지털 기술에 관심을 가지며
+Photoshop을 독학하고 다양한 콘텐츠를 제작하였습니다.
+</p>
+</div>
+<div class="timeline-item">
+<h3>1학년 | 기초 역량 구축</h3>
+<p>
+드로잉, 색채, 레이아웃 디자인과
+HTML, CSS, JavaScript를 학습하였습니다.
+</p>
+</div>
+<div class="timeline-item">
+<h3>2학년 | 융합 역량 확장</h3>
+<p>
+인터랙션 디자인, AI 디자인, 창의적 코딩을 배우며
+디지털 콘텐츠 프로젝트에 참여했습니다.
+</p>
+</div>
+<div class="timeline-item">
+<h3>3학년 | 산업 연계 실무 경험</h3>
+<p>
+교육 디자인과 지역 산업 융합 프로젝트를 수행하며
+현장 조사와 사용자 경험 연구를 진행했습니다.
+</p>
+</div>
+<div class="timeline-item">
+<h3>4학년 | 미래를 향한 도전</h3>
+<p>
+지역 관광 디지털 융합 디자인 프로젝트를 수행하며
+실무형 포트폴리오를 구축했습니다.
+</p>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<h2 class="section-title">기술 스택</h2>
+<div class="skills">
+<div class="skill">HTML5</div>
+<div class="skill">CSS3</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Photoshop</div>
+<div class="skill">Illustrator</div>
+<div class="skill">Figma</div>
+<div class="skill">AI Design</div>
+<div class="skill">Responsive Web</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="section-title">프로젝트</h2>
+<div class="projects">
+<div class="project">
+<h3>지역 관광 홍보 웹사이트</h3>
+<p>지역 문화를 소개하는 반응형 웹 플랫폼</p>
+</div>
+<div class="project">
+<h3>AI 콘텐츠 제작</h3>
+<p>AI 기반 시각 콘텐츠 및 홍보물 제작</p>
+</div>
+<div class="project">
+<h3>인터랙티브 웹 디자인</h3>
+<p>사용자 경험 중심의 동적 웹페이지 개발</p>
+</div>
+<div class="project">
+<h3>브랜딩 디자인</h3>
+<p>지역 특성을 반영한 시각 아이덴티티 구축</p>
+</div>
+</div>
+</section>
+
+<section id="vision">
+<h2 class="section-title">나의 비전</h2>
+<div class="vision">
+디자인과 기술을 융합하여
+사람과 산업, 지역과 미래를 연결하는
+산업융합디자이너로 성장하는 것이 목표입니다.
+</div>
+</section>
+
+<footer>
+© 2026 Jin Chungyeon Portfolio
+</footer>
+
+<script>
+const items = document.querySelectorAll('.timeline-item');
+const observer = new IntersectionObserver(entries=>{
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+},{threshold:0.2});
+
+items.forEach(item=>{
+observer.observe(item);
+});
+</script>
+</body>
+</html>
